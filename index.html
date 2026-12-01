@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Med od bagrema · OPG Ana · AgroTrag (demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#F6F1E4;color:#1D2A23;max-width:520px;margin:0 auto;min-height:100vh}
+.hero{background:linear-gradient(135deg,#F4B44A,#C97A12);color:#fff;padding:22px 22px 26px;position:relative}
+.url{font-size:13px;opacity:.9}
+.hero h1{font:800 34px/1.05 Outfit;margin-top:70px}
+.hero p{font-weight:600;margin-top:6px}
+.demo{position:absolute;top:18px;right:18px;background:rgba(15,46,33,.85);font:600 12px Inter;padding:6px 10px;border-radius:999px}
+main{padding:20px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font:600 13px Inter;padding:6px 12px;border-radius:999px}
+.ok{background:#DCEFD5;color:#2F6B22}.ser{background:#FBE9CC;color:#8A5A10}
+h2{font:700 20px Outfit;color:#17402F;margin:24px 0 10px}
+.tl{border-left:4px solid #5FA84E;padding-left:16px;display:flex;flex-direction:column;gap:14px}
+.tl div{position:relative}
+.tl div:before{content:"";position:absolute;left:-25px;top:4px;width:14px;height:14px;border-radius:50%;background:#5FA84E;border:3px solid #F6F1E4}
+.tl small{color:#5B6B61}
+.box{background:#FFFDF8;border:2px solid #E2DACA;border-radius:16px;padding:14px 16px;margin-top:12px}
+.btn{display:block;margin-top:16px;background:#17402F;color:#fff;text-align:center;padding:14px;border-radius:14px;font:600 16px Inter;border:0;width:100%}
+.lock{font-family:monospace;font-size:12px;color:#5B6B61;word-break:break-all}
+footer{text-align:center;color:#5B6B61;font-size:13px;padding:24px 20px 40px}
+footer b{color:#17402F}footer span{color:#E39B2D}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="url">Javni profil serije · AgroTrag</div>
+  <div class="demo">DEMO · fiktivni primjer</div>
+  <h1>Med od bagrema</h1>
+  <p>OPG Ana · Ludbreg</p>
+</div>
+<main>
+  <div class="tags"><span class="tag ok">✓ Provjereni proizvođač (MIBPG)</span><span class="tag ok">✓ Količina u skladu s brojem košnica</span><span class="tag ser">Serija 2027-0412</span><span class="tag ser">450 g</span></div>
+  <h2>Put proizvoda</h2>
+  <div class="tl">
+    <div><b>12. 4. 2027.</b> Košnice postavljene na bagremu<br><small>Kalničko gorje · 40 košnica</small></div>
+    <div><b>28. 5. 2027.</b> Vrcanje<br><small>210 kg meda</small></div>
+    <div><b>2. 6. 2027.</b> Punjenje u staklenke od 450 g<br><small>466 staklenki u seriji</small></div>
+    <div><b>5. 6. 2027.</b> Na prodaji<br><small>Tržnica Varaždin, štand 14</small></div>
+  </div>
+  <h2>Kvaliteta</h2>
+  <div class="box">📄 Analiza kvalitete meda: akreditirani laboratorij (PDF)</div>
+  <div class="box">🔒 Zapis je zaključan 5. 6. 2027.; svaka kasnija promjena vidjela bi se u povijesti zapisa.<br><span class="lock">otisak: 9f2c…b71e</span></div>
+  <h2>O proizvođaču</h2>
+  <div class="box">Ana se pčelarstvom bavi 12 godina. Košnice seli prateći cvatnju bagrema, lipe i kestena.</div>
+  <button class="btn" onclick="this.textContent='✓ Pratite OPG Ana'">★ Prati OPG Ana</button>
+</main>
+<footer>Sljedivost omogućuje <b>Agro<span>Trag</span></b> · Od polja do police — provjerljivo.<br>Ovo je demonstracijski primjer iz studentskog projekta.</footer>
+</body>
+</html>
